@@ -113,15 +113,16 @@
 <main>
   <h1>Privacy policy</h1>
   <p class="standfirst">What the gldtgthr extension reads, what it keeps, and what leaves your machine.</p>
-  <p class="dim">Effective 2 December 2026.</p>
+  <p class="dim">Effective 3 December 2026, for version 0.1.1.</p>
 
   <h2>What it reads</h2>
   <p>
     The extension reads the pages you visit in normal browser windows: the
     labels sites already publish about what is on the page (a product's name
     and brand, a show's title, an article's section), and how long you stay.
-    It does not run in Incognito or private windows. Pages you stay on for
-    less than ten seconds are not counted.
+    Anything seen in a private window is dropped before it is stored, whatever
+    your browser settings. A page you stay on for less than ten seconds is not
+    counted, unless you come back to it on three separate visits.
   </p>
 
   <h2>What stays on your machine</h2>
@@ -138,15 +139,27 @@
   <ul class="plain">
     <li><strong>A username you pick.</strong> Not your real name. No email, phone number or password is ever asked for.</li>
     <li><strong>What you're open to</strong> — friends, romance, work — and, if you choose romance, that you confirmed you are 18 or over.</li>
-    <li><strong>A signature:</strong> category weights, and one-way salted hashes of the things you've spent time on. No titles, no addresses, no browsing history. The server rejects anything else.</li>
+    <li><strong>A signature:</strong> category weights, and one-way salted hashes of the things you've spent time on and of their makers, subjects and shelves (a show, a channel, "trail running shoes", a genre). No titles, no addresses, no browsing history. The server rejects anything else. Politics, health and faith count unless you switch them off; switched off, they never leave your machine.</li>
     <li><strong>A public encryption key</strong>, so matches can message you.</li>
     <li><strong>Who you've chosen to engage with, blocks, and reports</strong> you make (a report can include a short reason you write).</li>
-    <li><strong>Messages, end-to-end encrypted on your machine.</strong> The server stores only sealed ciphertext and refuses plaintext; it cannot read them.</li>
+    <li><strong>Messages, end-to-end encrypted on your machine.</strong> The server stores only sealed ciphertext and refuses plaintext; it cannot read them. It does keep when each one was sent.</li>
     <li><strong>The day you joined</strong> — the day, not the time.</li>
   </ul>
   <p>
-    The gldtgthr server does not record your IP address, and keeps no log of
-    what you request. Your sign-in token is stored only as a hash.
+    The gldtgthr server never writes down your IP address and keeps no log of
+    what you request. It holds the address in memory for at most an hour, only
+    to limit how many accounts one address can create. Your sign-in token is
+    stored only as a hash.
+  </p>
+  <p>
+    <strong>What a hash can and cannot hide.</strong> A hash cannot be turned
+    back into a title. But because everyone's hashes have to be comparable for
+    matching to work, someone with the extension's code - including us - could
+    hash a common name ("The Bear", "trail running shoes") and see who holds it.
+    We do not do that, and the server stops other members trying it (nobody is
+    listed on one shared thing, scores are whole percentages, and profile
+    updates are limited). The next version removes the possibility altogether
+    by matching without the server ever holding comparable hashes.
   </p>
 
   <h2>What other people see</h2>
@@ -166,10 +179,17 @@
   <h2>Deleting it</h2>
   <p>
     <strong>Delete everything</strong> in the extension erases what's on your
-    machine and removes your account from the server: your username, signature,
-    engagements, and every message in every conversation you were part of, on
-    both sides. Blocks and reports other people made about an account are kept
-    so they can't be escaped by leaving and rejoining.
+    machine, including your encryption key, and removes your account from the
+    server: your username, signature, engagements, and every message in every
+    conversation you were part of, on both sides. If the server can't be
+    reached, your browsing is still cleared and your account is kept so that
+    pressing the button again finishes the job.
+  </p>
+  <p>
+    Reports other people made about an account are kept. Blocks belong to the
+    account they were made against: someone who deletes their account and
+    joins again arrives as a new person, because linking the two would mean
+    tracking people, which gldtgthr does not do.
   </p>
 
   <h2>Contact</h2>
