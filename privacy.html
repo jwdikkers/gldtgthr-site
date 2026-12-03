@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gldtgthr — privacy policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#f4f1ea; --ground:#0b0b0c; --dim:#8b8880;
+    --line:rgba(244,241,234,.14);
+    --display:"Archivo Black","Helvetica Neue","Arial Black",Arial,sans-serif;
+    --text:"Archivo",-apple-system,system-ui,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--ground); color:var(--ink);
+    font-family:var(--text); font-size:17px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:20px clamp(18px,5vw,56px); border-bottom:1px solid var(--line);
+  }
+  .mark{ font-family:var(--display); font-size:14px; letter-spacing:.15em; text-transform:uppercase }
+  .mark span{ opacity:.55 }
+  .back{ color:var(--dim); font-size:11px; letter-spacing:.14em; text-transform:uppercase; text-decoration:none }
+  .back:hover{ color:var(--ink) }
+
+  main{ max-width:660px; margin:0 auto; padding:clamp(36px,7vw,76px) clamp(18px,5vw,24px) 110px }
+  h1{
+    font-family:var(--display); font-size:clamp(30px,6vw,52px); line-height:1.05;
+    letter-spacing:-.02em; margin:0 0 10px;
+  }
+  .standfirst{ color:var(--dim); font-size:clamp(17px,2vw,20px); margin:0 0 8px; line-height:1.55 }
+  h2{
+    font-family:var(--display); font-size:clamp(17px,2.4vw,23px); line-height:1.25;
+    margin:56px 0 14px; letter-spacing:-.01em;
+  }
+  h3{ font-size:15px; font-weight:700; margin:26px 0 6px }
+  p{ margin:0 0 16px }
+  strong{ font-weight:700 }
+  .dim{ color:var(--dim) }
+  a{ color:var(--ink) }
+
+  .dl{ margin:30px 0 8px }
+  .btn{
+    display:inline-block; font-family:var(--display); text-transform:uppercase;
+    font-size:13px; letter-spacing:.13em; line-height:1;
+    padding:17px 28px; border:1px solid transparent; cursor:pointer;
+    text-decoration:none; background:var(--ink); color:var(--ground);
+    transition:background .18s ease;
+  }
+  .btn:hover{ background:#fff }
+  .btn.ghost{ background:none; color:var(--ink); border-color:rgba(244,241,234,.34) }
+  .btn.ghost:hover{ border-color:var(--ink) }
+  .btn:focus-visible{ outline:2px solid var(--ink); outline-offset:3px }
+  .meta{ color:var(--dim); font-size:13px; margin:0 0 30px }
+
+  ol.steps{ counter-reset:s; list-style:none; padding:0; margin:22px 0 0 }
+  ol.steps li{
+    counter-increment:s; position:relative; padding-left:52px; margin-bottom:30px;
+  }
+  ol.steps li::before{
+    content:counter(s); position:absolute; left:0; top:1px;
+    font-family:var(--display); font-size:13px; width:32px; height:32px;
+    border:1px solid var(--line); display:flex; align-items:center; justify-content:center;
+  }
+  ol.steps b{ display:block; margin-bottom:3px }
+  ol.steps p{ margin:0 0 10px }
+
+  .card{ border:1px solid var(--line); padding:clamp(18px,3vw,26px); margin:24px 0 }
+  .card h3{ margin-top:0 }
+  .card p:last-child{ margin-bottom:0 }
+
+  code, .copyrow code{
+    font-family:ui-monospace,Menlo,monospace; font-size:14px;
+    background:rgba(244,241,234,.07); border:1px solid var(--line);
+    padding:3px 7px;
+  }
+  .copyrow{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:4px 0 10px }
+  .copybtn{
+    font-family:var(--text); font-size:11px; letter-spacing:.12em; text-transform:uppercase;
+    background:none; border:1px solid var(--line); color:var(--dim);
+    padding:7px 11px; cursor:pointer;
+  }
+  .copybtn:hover{ color:var(--ink); border-color:var(--ink) }
+
+  ul.plain{ padding-left:20px; margin:0 0 16px }
+  ul.plain li{ margin-bottom:9px }
+
+  .warn{ border-left:3px solid var(--ink); padding:4px 0 4px 18px; margin:30px 0 }
+  .warn b{ display:block; margin-bottom:4px }
+
+  footer{
+    border-top:1px solid var(--line); padding:26px clamp(18px,5vw,56px) 60px;
+    color:var(--dim); font-size:13px; max-width:660px; margin:0 auto;
+  }
+  footer a{ color:var(--dim) }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="mark">gld<span>tgthr</span></div>
+  <a class="back" href="index.html">← Back</a>
+</header>
+
+<main>
+  <h1>Privacy policy</h1>
+  <p class="standfirst">What the gldtgthr extension reads, what it keeps, and what leaves your machine.</p>
+  <p class="dim">Effective 2 December 2026.</p>
+
+  <h2>What it reads</h2>
+  <p>
+    The extension reads the pages you visit in normal browser windows: the
+    labels sites already publish about what is on the page (a product's name
+    and brand, a show's title, an article's section), and how long you stay.
+    It does not run in Incognito or private windows. Pages you stay on for
+    less than ten seconds are not counted.
+  </p>
+
+  <h2>What stays on your machine</h2>
+  <p>
+    For each thing you spend time on, the extension stores its title, address,
+    site, brand, image address, category and how long you spent on it — in
+    your browser's own extension storage, on your device. None of this is ever
+    sent anywhere. You can see all of it under <strong>Your screen life</strong>
+    in the extension, and erase it with <strong>Delete everything</strong>.
+  </p>
+
+  <h2>What is sent to our server</h2>
+  <p>Only if you choose to join, and only this:</p>
+  <ul class="plain">
+    <li><strong>A username you pick.</strong> Not your real name. No email, phone number or password is ever asked for.</li>
+    <li><strong>What you're open to</strong> — friends, romance, work — and, if you choose romance, that you confirmed you are 18 or over.</li>
+    <li><strong>A signature:</strong> category weights, and one-way salted hashes of the things you've spent time on. No titles, no addresses, no browsing history. The server rejects anything else.</li>
+    <li><strong>A public encryption key</strong>, so matches can message you.</li>
+    <li><strong>Who you've chosen to engage with, blocks, and reports</strong> you make (a report can include a short reason you write).</li>
+    <li><strong>Messages, end-to-end encrypted on your machine.</strong> The server stores only sealed ciphertext and refuses plaintext; it cannot read them.</li>
+    <li><strong>The day you joined</strong> — the day, not the time.</li>
+  </ul>
+  <p>
+    The gldtgthr server does not record your IP address, and keeps no log of
+    what you request. Your sign-in token is stored only as a hash.
+  </p>
+
+  <h2>What other people see</h2>
+  <p>
+    A match sees your username, what you're both open to, and how much your
+    screen life overlaps — as a percentage overall and by area (for example
+    "Music 80%"). They never see what the specific things were.
+  </p>
+
+  <h2>What we never do</h2>
+  <ul class="plain">
+    <li>Sell, rent or share your data with anyone.</li>
+    <li>Use it for advertising, or for anything other than matching you with people.</li>
+    <li>Use it to determine creditworthiness or for lending.</li>
+  </ul>
+
+  <h2>Deleting it</h2>
+  <p>
+    <strong>Delete everything</strong> in the extension erases what's on your
+    machine and removes your account from the server: your username, signature,
+    engagements, and every message in every conversation you were part of, on
+    both sides. Blocks and reports other people made about an account are kept
+    so they can't be escaped by leaving and rejoining.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy: use the support link on the extension's
+    Chrome Web Store listing.
+  </p>
+</main>
+
+<footer>
+  gldtgthr · <a href="index.html">Home</a> · <a href="how-it-works.html">How it works</a>
+</footer>
+</body>
+</html>
