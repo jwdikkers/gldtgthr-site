@@ -145,7 +145,6 @@
 
 <div id="cta">
   <button id="install" class="btn primary" type="button">Add to browser</button>
-  <button id="login" class="btn ghost" type="button">Log in</button>
 </div>
 
 <div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
@@ -202,12 +201,13 @@ const CFG = {
   SHOW_STATEMENT_AT_END: true
 };
 
-/* Wire these up when they exist and the buttons stop explaining
-   themselves and start working. Until then each button opens a panel
-   that says plainly what it will do. */
+/* Every button on this page must point at something real. There is no
+   `login` here and there never will be: an account is a key held inside the
+   extension, on that person's own machine, so there is nothing on a server
+   for a web page to sign in to. A Log in button sat here for three months
+   opening a panel that apologised for itself. */
 const ENDPOINTS = {
-  install: 'install.html',   // the developer route; a store listing replaces this
-  login:   'install.html#signing-in'   // sign-in lives in the extension, not on the web
+  install: 'install.html'   // the developer route; a store listing replaces this
 };
 
 /* ================================================================== *
@@ -220,7 +220,6 @@ const replayBtn   = document.getElementById('replay');
 const howLink     = document.getElementById('how');
 const cta         = document.getElementById('cta');
 const installBtn  = document.getElementById('install');
-const loginBtn    = document.getElementById('login');
 const sheet       = document.getElementById('sheet');
 const sheetTitle  = document.getElementById('sheetTitle');
 const sheetBody   = document.getElementById('sheetBody');
@@ -851,15 +850,6 @@ installBtn.addEventListener('click', function(){
     { text: 'Read exactly how it works, in plain terms: how-it-works.html',
       note: true }
   ], installBtn);
-});
-
-loginBtn.addEventListener('click', function(){
-  if (ENDPOINTS.login){ window.location.href = ENDPOINTS.login; return; }
-  openSheet('Accounts are not open yet', [
-    'There is no account to log in to yet. Sign-in arrives with the extension, '
-      + 'because the account only means anything once there is something to match on.',
-    { text: 'This page is a concept preview.', note: true }
-  ], loginBtn);
 });
 
 /* sit the buttons under the wordmark, never overlapping it or the
