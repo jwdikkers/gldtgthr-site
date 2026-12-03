@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gldtgthr — install it</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#f4f1ea; --ground:#0b0b0c; --dim:#8b8880;
+    --line:rgba(244,241,234,.14);
+    --display:"Archivo Black","Helvetica Neue","Arial Black",Arial,sans-serif;
+    --text:"Archivo",-apple-system,system-ui,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--ground); color:var(--ink);
+    font-family:var(--text); font-size:17px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:20px clamp(18px,5vw,56px); border-bottom:1px solid var(--line);
+  }
+  .mark{ font-family:var(--display); font-size:14px; letter-spacing:.15em; text-transform:uppercase }
+  .mark span{ opacity:.55 }
+  .back{ color:var(--dim); font-size:11px; letter-spacing:.14em; text-transform:uppercase; text-decoration:none }
+  .back:hover{ color:var(--ink) }
+
+  main{ max-width:660px; margin:0 auto; padding:clamp(36px,7vw,76px) clamp(18px,5vw,24px) 110px }
+  h1{
+    font-family:var(--display); font-size:clamp(30px,6vw,52px); line-height:1.05;
+    letter-spacing:-.02em; margin:0 0 10px;
+  }
+  .standfirst{ color:var(--dim); font-size:clamp(17px,2vw,20px); margin:0 0 8px; line-height:1.55 }
+  h2{
+    font-family:var(--display); font-size:clamp(17px,2.4vw,23px); line-height:1.25;
+    margin:56px 0 14px; letter-spacing:-.01em;
+  }
+  h3{ font-size:15px; font-weight:700; margin:26px 0 6px }
+  p{ margin:0 0 16px }
+  strong{ font-weight:700 }
+  .dim{ color:var(--dim) }
+  a{ color:var(--ink) }
+
+  .dl{ margin:30px 0 8px }
+  .btn{
+    display:inline-block; font-family:var(--display); text-transform:uppercase;
+    font-size:13px; letter-spacing:.13em; line-height:1;
+    padding:17px 28px; border:1px solid transparent; cursor:pointer;
+    text-decoration:none; background:var(--ink); color:var(--ground);
+    transition:background .18s ease;
+  }
+  .btn:hover{ background:#fff }
+  .btn.ghost{ background:none; color:var(--ink); border-color:rgba(244,241,234,.34) }
+  .btn.ghost:hover{ border-color:var(--ink) }
+  .btn:focus-visible{ outline:2px solid var(--ink); outline-offset:3px }
+  .meta{ color:var(--dim); font-size:13px; margin:0 0 30px }
+
+  ol.steps{ counter-reset:s; list-style:none; padding:0; margin:22px 0 0 }
+  ol.steps li{
+    counter-increment:s; position:relative; padding-left:52px; margin-bottom:30px;
+  }
+  ol.steps li::before{
+    content:counter(s); position:absolute; left:0; top:1px;
+    font-family:var(--display); font-size:13px; width:32px; height:32px;
+    border:1px solid var(--line); display:flex; align-items:center; justify-content:center;
+  }
+  ol.steps b{ display:block; margin-bottom:3px }
+  ol.steps p{ margin:0 0 10px }
+
+  .card{ border:1px solid var(--line); padding:clamp(18px,3vw,26px); margin:24px 0 }
+  .card h3{ margin-top:0 }
+  .card p:last-child{ margin-bottom:0 }
+
+  code, .copyrow code{
+    font-family:ui-monospace,Menlo,monospace; font-size:14px;
+    background:rgba(244,241,234,.07); border:1px solid var(--line);
+    padding:3px 7px;
+  }
+  .copyrow{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:4px 0 10px }
+  .copybtn{
+    font-family:var(--text); font-size:11px; letter-spacing:.12em; text-transform:uppercase;
+    background:none; border:1px solid var(--line); color:var(--dim);
+    padding:7px 11px; cursor:pointer;
+  }
+  .copybtn:hover{ color:var(--ink); border-color:var(--ink) }
+
+  ul.plain{ padding-left:20px; margin:0 0 16px }
+  ul.plain li{ margin-bottom:9px }
+
+  .warn{ border-left:3px solid var(--ink); padding:4px 0 4px 18px; margin:30px 0 }
+  .warn b{ display:block; margin-bottom:4px }
+
+  footer{
+    border-top:1px solid var(--line); padding:26px clamp(18px,5vw,56px) 60px;
+    color:var(--dim); font-size:13px; max-width:660px; margin:0 auto;
+  }
+  footer a{ color:var(--dim) }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="mark">gld<span>tgthr</span></div>
+  <a class="back" href="index.html">← Back</a>
+</header>
+
+<main>
+  <h1>Install it</h1>
+  <p class="standfirst">
+    gldtgthr isn't in the Chrome store yet, so this is the developer route:
+    download a folder, and tell Chrome to load it. Five minutes, and you can
+    remove it in two clicks.
+  </p>
+
+  <div class="dl">
+    <a class="btn" href="gldtgthr-extension.zip" download>Download gldtgthr</a>
+  </div>
+  <p class="meta">
+    gldtgthr-extension.zip · version 0.1.0 · 51 KB ·
+    Chrome, Edge, Brave or Opera on Mac or Windows
+  </p>
+
+  <h2>What to do</h2>
+  <ol class="steps">
+    <li>
+      <b>Download it, then move the folder somewhere you won't tidy up.</b>
+      <p>
+        Unzip it — double-click on a Mac, right-click → Extract All on Windows —
+        and you'll get a folder called <code>gldtgthr-extension</code>. Drag it
+        out of Downloads into Documents, or anywhere you'll leave alone.
+      </p>
+      <p class="dim">
+        This matters. Chrome doesn't copy the folder, it reads it where it sits.
+        Delete it or move it later and the extension stops working.
+      </p>
+    </li>
+    <li>
+      <b>Open your extensions page.</b>
+      <p>
+        Copy this into the address bar and press enter. A link can't take you
+        there — Chrome blocks web pages from opening its own settings, which is
+        a good thing.
+      </p>
+      <div class="copyrow">
+        <code id="extUrl">chrome://extensions</code>
+        <button class="copybtn" type="button" data-copy="#extUrl">Copy</button>
+      </div>
+      <p class="dim">
+        On Edge it's <code>edge://extensions</code>, on Brave
+        <code>brave://extensions</code>, on Opera <code>opera://extensions</code>.
+      </p>
+    </li>
+    <li>
+      <b>Turn on Developer mode.</b>
+      <p>
+        It's the switch in the top right of that page. Nothing else on your
+        machine changes; it only lets you load an extension that didn't come
+        from the store.
+      </p>
+    </li>
+    <li>
+      <b>Click “Load unpacked”, and choose the folder.</b>
+      <p>
+        Three buttons appear on the left once Developer mode is on. Pick
+        <strong>Load unpacked</strong>, then select the
+        <code>gldtgthr-extension</code> folder itself — not a file inside it.
+        If the picker won't let you choose it, you're one level too deep: go up
+        until you see <code>manifest.json</code> sitting alongside
+        <code>src</code> and <code>icons</code>.
+      </p>
+      <p>
+        gldtgthr appears in the list straight away. No restart.
+      </p>
+    </li>
+    <li>
+      <b>Pin it, and pick a name.</b>
+      <p>
+        Click the jigsaw-piece icon by the address bar and pin gldtgthr so it
+        stays visible. Open it, go to <strong>Matches → Open matches</strong>,
+        choose a username — not your real one — and press <strong>Join</strong>.
+      </p>
+      <p class="dim">
+        The server box should already read
+        <code>https://api.gldtgthr.us</code>. Leave it alone.
+      </p>
+    </li>
+    <li>
+      <b>Then just use your browser.</b>
+      <p>
+        Spend more than ten seconds on a real page — a product, an episode, an
+        article — and it starts showing up. A quick bounce doesn't count.
+        Percentages against other people appear once there are two of you with
+        something in common.
+      </p>
+    </li>
+  </ol>
+
+  <h2>Things you should know before you do it</h2>
+
+  <div class="warn">
+    <b>It reads every page you visit.</b>
+    That is the whole mechanism, and there's no version of this that doesn't.
+    What leaves your machine is category percentages and salted hashes of item
+    ids — never titles, addresses or history. You can see exactly what would be
+    sent, at any moment, under <strong>What leaves</strong> in the extension.
+    <a href="how-it-works.html">The full account is here.</a>
+  </div>
+
+  <div class="warn">
+    <b>Chrome will nag you about developer mode.</b>
+    Every so often on startup you'll get “Disable developer mode extensions”.
+    Click the X, not Disable. That prompt is Chrome's way of catching
+    extensions people were tricked into side-loading; here you know what it is,
+    because you came to this page for it.
+  </div>
+
+  <div class="warn">
+    <b>It will not update itself.</b>
+    Store extensions update silently. This one can't. When there's a new
+    version, download it again, replace the folder, and press the refresh arrow
+    on the gldtgthr card in <code>chrome://extensions</code>.
+  </div>
+
+  <div class="warn">
+    <b>Private windows are the boundary.</b>
+    gldtgthr is deliberately switched off in Incognito, and there is no setting
+    to change that. Anything you'd rather it didn't see, browse privately. There
+    are no other toggles — no category opt-outs, no safe mode. It matches people
+    on their whole selves.
+  </div>
+
+  <h2>Getting rid of it</h2>
+  <p>
+    Open the extension, press <strong>Delete everything</strong> — that removes
+    your account, your matches and every message, on the server as well as on
+    your machine — then <strong>Remove</strong> on the gldtgthr card in
+    <code>chrome://extensions</code>, and delete the folder. Nothing is left
+    behind on either side.
+  </p>
+
+  <h2>If it doesn't work</h2>
+  <ul class="plain">
+    <li>
+      <strong>“Manifest file is missing or unreadable”</strong> — you selected
+      the wrong folder. You want the one that directly contains
+      <code>manifest.json</code>.
+    </li>
+    <li>
+      <strong>Nothing shows up in “Your screen life”</strong> — pages need more
+      than ten seconds each, and homepages and search results are ignored on
+      purpose. Open an actual product or article and stay on it.
+    </li>
+    <li>
+      <strong>Red text under Join</strong> — that's the server talking. Send it
+      to whoever sent you here, word for word; it says exactly what went wrong.
+    </li>
+    <li>
+      <strong>It stopped working for no reason</strong> — the folder moved or
+      was deleted. Chrome will show the card greyed out with an error.
+    </li>
+  </ul>
+</main>
+
+<footer>
+  gldtgthr · <a href="index.html">Home</a> · <a href="how-it-works.html">How it works</a>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  document.querySelectorAll('.copybtn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var el = document.querySelector(b.getAttribute('data-copy'));
+      if (!el) return;
+      var text = el.textContent;
+      var done = function(){ b.textContent = 'Copied'; setTimeout(function(){ b.textContent = 'Copy'; }, 1600); };
+      var failed = function(){ b.textContent = 'Copy it by hand'; };
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, failed);
+        return;
+      }
+      /* no clipboard API (older browser, or a page served over plain http):
+         select the text so it can be copied manually rather than pretending */
+      try {
+        var r = document.createRange();
+        r.selectNodeContents(el);
+        var s = window.getSelection();
+        s.removeAllRanges();
+        s.addRange(r);
+        done();
+      } catch (e){ failed(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
