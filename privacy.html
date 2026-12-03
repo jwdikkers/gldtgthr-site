@@ -113,7 +113,7 @@
 <main>
   <h1>Privacy policy</h1>
   <p class="standfirst">What the gldtgthr extension reads, what it keeps, and what leaves your machine.</p>
-  <p class="dim">Effective 3 December 2026, for version 0.1.1.</p>
+  <p class="dim">Effective 3 December 2026, for version 0.2.0.</p>
 
   <h2>What it reads</h2>
   <p>
@@ -121,7 +121,11 @@
     labels sites already publish about what is on the page (a product's name
     and brand, a show's title, an article's section), and how long you stay.
     Anything seen in a private window is dropped before it is stored, whatever
-    your browser settings. A page you stay on for less than ten seconds is not
+    your browser settings. A small language model inside the extension reads
+    the title of each thing and sorts it into one of about 2,000 interest
+    groups ("German opera composers", "Neapolitan pizza"). It runs entirely on
+    your computer, from files packaged in the extension; nothing is sent
+    anywhere to do it. A page you stay on for less than ten seconds is not
     counted, unless you come back to it on three separate visits.
   </p>
 
@@ -139,11 +143,15 @@
   <ul class="plain">
     <li><strong>A username you pick.</strong> Not your real name. No email, phone number or password is ever asked for.</li>
     <li><strong>What you're open to</strong> — friends, romance, work — and, if you choose romance, that you confirmed you are 18 or over.</li>
-    <li><strong>A signature:</strong> category weights, and one-way salted hashes of the things you've spent time on and of their makers, subjects and shelves (a show, a channel, "trail running shoes", a genre). No titles, no addresses, no browsing history. The server rejects anything else. Politics, health and faith count unless you switch them off; switched off, they never leave your machine.</li>
+    <li><strong>A signature:</strong> category weights, and one-way salted hashes of the things you've spent time on, of their makers, subjects and shelves (a show, a channel, "trail running shoes", a genre), and of the interest groups they fall into. No titles, no addresses, no browsing history. The server rejects anything else. Politics, health and faith count unless you switch them off; switched off, they never leave your machine.</li>
     <li><strong>A public encryption key</strong>, so matches can message you.</li>
     <li><strong>Who you've chosen to engage with, blocks, and reports</strong> you make (a report can include a short reason you write).</li>
     <li><strong>Messages, end-to-end encrypted on your machine.</strong> The server stores only sealed ciphertext and refuses plaintext; it cannot read them. It does keep when each one was sent.</li>
     <li><strong>The day you joined</strong> — the day, not the time.</li>
+    <li><strong>One scrambled usage report a week</strong>, so the interest groups can improve: it names
+      one group you hold and whether it fits you well, encoded with a standard privacy method (local
+      differential privacy) so that the report on its own could equally have come from almost anyone. The
+      server keeps only running totals across everyone, never the report itself.</li>
   </ul>
   <p>
     The gldtgthr server never writes down your IP address and keeps no log of
