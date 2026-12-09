@@ -113,7 +113,7 @@
 <main>
   <h1>Privacy policy</h1>
   <p class="standfirst">What the gldtgthr extension reads, what it keeps, and what leaves your machine.</p>
-  <p class="dim">Effective 3 December 2026, for version 0.3.0.</p>
+  <p class="dim">Effective 9 December 2026, for version 0.3.0.</p>
 
   <h2>What it reads</h2>
   <p>
@@ -143,7 +143,8 @@
   <ul class="plain">
     <li><strong>A username you pick.</strong> Not your real name. No email, phone number or password is ever asked for.</li>
     <li><strong>What you're open to</strong> — friends, romance, work — and, if you choose romance, that you confirmed you are 18 or over.</li>
-    <li><strong>A signature:</strong> category weights, and one-way salted hashes of the things you've spent time on, of their makers, subjects and shelves (a show, a channel, "trail running shoes", a genre), and of the interest groups they fall into - each marked, when it applies, as something very widely seen (a viral video, a chart-topper, a bestseller), because sharing those says little about two people. No titles, no addresses, no browsing history. The server rejects anything else. Politics, health and faith count unless you switch them off; switched off, they never leave your machine.</li>
+    <li><strong>Category weights</strong>, and how much you have in each area of life (a total per area, not what it is made of).</li>
+    <li><strong>Scrambled lists, one per comparison.</strong> To compare you with someone, your extension scrambles the things you've spent time on, their makers, subjects and shelves (a show, a channel, "trail running shoes", a genre) and the interest groups they fall into, with a key that exists only on your machine and only for that one comparison. The other person's extension scrambles your list again with its own key, and yours does the same to theirs. The server only ever handles scrambled values: it passes each list to the other machine, counts how many of the twice-scrambled values match in each area, and deletes them all. Each entry carries only its kind (a thing, a maker, a subject, a group), its area, how deep it goes and whether it is something very widely seen (a viral video, a chart-topper, a bestseller), because sharing those says little about two people. No titles, no addresses, no browsing history. The server rejects anything else. Politics, health and faith count unless you switch them off; switched off, they never leave your machine.</li>
     <li><strong>A public encryption key</strong>, so matches can message you.</li>
     <li><strong>Who you've chosen to engage with, blocks, and reports</strong> you make (a report can include a short reason you write).</li>
     <li><strong>Messages, end-to-end encrypted on your machine.</strong> The server stores only sealed ciphertext and refuses plaintext; it cannot read them. It does keep when each one was sent.</li>
@@ -160,15 +161,14 @@
     stored only as a hash.
   </p>
   <p>
-    <strong>What a hash can and cannot hide.</strong> A hash cannot be turned
-    back into a title. But because everyone's hashes have to be comparable for
-    matching to work, someone with the extension's code - including us - could
-    hash a common name ("The Bear", "trail running shoes") and see who holds it.
-    We do not do that, and the server stops other members trying it (nobody is
-    listed on one shared thing, scores are whole percentages, and profile
-    updates are limited). A way of matching in which the server never holds
-    comparable hashes is built and being tested, but is not switched on yet;
-    until it is, what this paragraph describes applies.
+    <strong>What scrambling can and cannot hide.</strong> The server never
+    holds anything it could compare a guess against: every list is scrambled
+    with a key that only one machine has, for one comparison, and the server
+    keeps only how many values matched in each area. One limit no design
+    removes: anyone compared with you - a member, or someone running the
+    server who joins as a member - learns how much you share with whatever
+    they fed in. So each person takes part in at most 60 comparisons a week,
+    nobody is listed on one shared thing, and scores are whole percentages.
   </p>
 
   <h2>What other people see</h2>

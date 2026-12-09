@@ -201,13 +201,13 @@
 
   <h2>What we won't claim</h2>
   <div class="card">
-    <h3>The codes are scrambled, not unbreakable.</h3>
-    <p class="dim">Everyone's codes must be comparable for matching to work, so
-      anyone with the extension's code — including us — could guess common
-      names and see who holds them. We don't, and other members are stopped
-      from trying. The fix — the two machines comparing directly, so the server
-      never holds comparable codes — is next. Until then, we won't call this
-      encrypted.</p>
+    <h3>Comparing is blind, not magic.</h3>
+    <p class="dim">The two machines scramble each other's lists with keys only
+      they hold, so the server never has anything it could test a guess
+      against — it only counts how many scrambled values match. But anyone
+      compared with you learns how much you share with whatever they fed in,
+      a fake member included. That is why each person takes part in at most 60
+      comparisons a week and nobody is listed on one shared thing.</p>
     <h3>Categories are rough.</h3>
     <p class="dim">Deciding what a page is about is still word matching on top
       of what the site declared. It gets things wrong; you can see every guess
